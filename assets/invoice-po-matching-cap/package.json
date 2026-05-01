@@ -1,0 +1,31 @@
+{
+  "name": "invoice-po-matching-cap",
+  "version": "1.0.0",
+  "workspaces": [
+    "ui"
+  ],
+  "dependencies": {
+    "@cap-js/hana": "^2",
+    "@sap/cds": "^9"
+  },
+  "devDependencies": {
+    "@cap-js/cds-test": "^1.0.1",
+    "@cap-js/sqlite": "^2",
+    "@sap/cds-dk": "^9.9.0",
+    "jest": "^30.3.0"
+  },
+  "scripts": {
+    "start": "cds-serve",
+    "dev:cap": "cds watch",
+    "dev:ui": "npm run dev --workspace=ui",
+    "build": "cds build --production",
+    "preview": "npm run build --workspace=ui && cds watch",
+    "test": "jest"
+  },
+  "cds": {
+    "requires": {
+      "auth": "dummy"
+    }
+  },
+  "private": true
+}

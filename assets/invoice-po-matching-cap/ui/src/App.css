@@ -1,0 +1,43 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: var(--sapFontFamily, '72', Arial, sans-serif);
+  background-color: var(--sapBackgroundColor, #f5f6f7);
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.app-body {
+  flex: 1;
+  padding: 1.5rem 2rem;
+  max-width: 1400px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.match-toolbar {
+  background: var(--sapBaseColor, #fff);
+  border: 1px solid var(--sapField_BorderColor, #89919a);
+  border-radius: var(--sapElement_BorderCornerRadius, 0.25rem);
+  padding: 0.75rem 1rem;
+  margin-bottom: 1rem;
+}
+
+.selection-info {
+  display: inline-flex;
+  align-items: center;
+}
+
+.tab-content {
+  padding: 1rem 0 0;
+}

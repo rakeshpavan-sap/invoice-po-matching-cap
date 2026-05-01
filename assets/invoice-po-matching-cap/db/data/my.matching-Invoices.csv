@@ -1,0 +1,9 @@
+ID,invoiceNumber,supplier,invoiceDate,amount,currency,status
+27869156-1f44-463c-b4a2-68d96adac2be,INV-2024-0101,Acme Supplies Ltd,2024-01-15,12500.00,USD,Unmatched
+27869157-c06f-46eb-8e52-a6c3ceab3038,INV-2024-0102,Global Tech Parts,2024-01-22,8750.50,USD,Unmatched
+27869158-3d91-444e-82f1-66de8fa483b3,INV-2024-0103,Nordic Components AS,2024-02-03,34200.00,EUR,Unmatched
+27869159-ad80-4679-b4d0-bdf523ce561e,INV-2024-0104,Sunrise Materials Inc,2024-02-14,5600.75,USD,Unmatched
+27869160-5eda-499c-8152-f958f4df678b,INV-2024-0105,Pacific Logistics Co,2024-02-28,19800.00,USD,Unmatched
+27869161-80a8-424e-ba3d-919d9f2fe7c7,INV-2024-0106,Berlin Industrial GmbH,2024-03-05,27300.00,EUR,Unmatched
+27869162-2879-4a7a-9be1-24e559d47bb8,INV-2024-0087,Vertex Supplies LLC,2024-01-08,9450.00,USD,Matched
+27869163-3eab-4011-81ac-3fbf5d610de6,INV-2024-0091,Eastern Trade Co,2024-01-11,16200.00,USD,Matched

@@ -1,0 +1,35 @@
+apiVersion: asset.sap/v1
+kind: Asset
+
+metadata:
+  name: invoice-po-matching-cap
+  version: 1.0.0
+
+type: cap-app
+
+provides:
+  protocols:
+    - odata-v4
+    - rest
+
+components:
+  - name: srv
+    type: srv
+    buildPath: .
+    port: 4004
+    provides:
+      endpoints:
+        - path: /odata/v4
+          port: 4004
+          protocol: http
+      protocols:
+        - odata-v4
+        - rest
+
+  - name: hdi-deployer
+    type: hdi-deployer
+    buildPath: .
+    requires:
+      - name: hdi-container
+    custom:
+      lifecycle: init

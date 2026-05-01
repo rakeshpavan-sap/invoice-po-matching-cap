@@ -1,0 +1,10 @@
+apiVersion: solution.sap/v1
+kind: Solution
+
+metadata:
+  name: invoice-po-matching
+  version: 1.0.0
+  description: CAP application for viewing unmatched invoices, open purchase orders, and manually matching invoices to POs.
+
+assets:
+  - ref: ./assets/invoice-po-matching-cap/asset.yaml
